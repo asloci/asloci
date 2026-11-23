@@ -2,8 +2,9 @@
 
 I help public-sector teams get value from their data and AI without vendor lock-in, multi-year contracts, or sending sensitive data to third-party clouds. I do this by helping them run private, auditable AI and analytics on their own machines, using an open-source stack.
 
-Independent data & AI engineer behind [Balans.ca/eu](https://balans.ca/eu).
-
+<!--
+Independent data & AI engineer behind [Balans.ca/](https://balans.ca/).
+-->
 ## Open-source stack
 
 Everything I deliver runs on tools you can inspect, host yourselves, and hand off without a license fee — all are industry-adopted.
