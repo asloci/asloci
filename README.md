@@ -11,7 +11,7 @@ M-government, diplomatic communications, fairness debt.
 
 ## Stack
 
-This stack helps to get private, auditable AI and analytics working on devices and infra you control.
+This stack helps to get private, auditable AI and analytics working on devices and infra you control:
 
 - 🦆 **DuckDB/DuckLake**: Fast SQL analytics and lakehouse tables without a cloud warehouse. <!-- *The core team [joined AWS in 2026](https://www.aboutamazon.com/news/company-news/aws-ducklabs) the database itself stays MIT-licensed and open.* -->
 - 🦙 **Ollama**: Open-weight LLM inference on hardware you control. Used across the Fortune 500. <!--  *[$88M Series B](https://ollama.com/blog/all-aboard-open-models) used across the Fortune 500.* -->
