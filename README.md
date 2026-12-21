@@ -20,5 +20,5 @@ I'm an independent applied AI engineer who likes libraries, cheering for the und
 
 ## Contact
 
-[adam(at)balans(dot)ca](mailto:adam@balans.ca)
+[adam(at)balans(dot)ca](mailto:adam@balans.ca)  
 *I’m available for scoped AI and data projects.*
