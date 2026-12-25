@@ -1,6 +1,6 @@
 # Adam M. Słociński
 
-I'm an independent applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.
+I'm an applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.
 
 ## Current Interests
 
